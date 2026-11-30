@@ -4,6 +4,10 @@
 Each entry is dated and arranged in reverse chronological order. 
 <hr>
 
+# 𖨠 26.12.02  𖨠 <br> 
+
+
+
 # 𖨠 26.11.25  𖨠 <br> 
 
 ### [Figma](https://www.figma.com/board/GGSjUsKEXbrpD3xKfX7BkW/Designing-Question?node-id=0-1&t=k26EDJP99MAbkiDU-1) 
@@ -49,7 +53,19 @@ Several games have stayed with me because of their sound:
 
   - How does sound transform our interactions with the digital world ?
 
+# Tutoring with Alexia & Joël
 
+- I need to determine if my research focuses on sound as
+  -  UX (User Experience) / feedback or
+  - sound as the main mechanic (gameplay)<br>
+  <u>→ **My research focuses on sound as UX.**</u>
+
+- Proposed methodology: identifier / créer une typologie des son du "quotidien" des jeux vidéos / interface. → possiblement créer une cartographie des sons.
+
+
+## Ref: 
+- [Listening to Noise and Silence - Salome Voegelin](https://alejandroquinteros.wordpress.com/wp-content/uploads/2012/02/listening_to_noise_and_silence_towards_a.pdf)
+- [L'orchestration du quotidien - Juliette Volcler](https://www.editionsladecouverte.fr/l_orchestration_du_quotidien-9782348064715)
 
 <hr>
 
